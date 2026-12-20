@@ -1,5 +1,17 @@
 # Marstek Venus Modbus Implementation mit ESP32 und ESPHome
 
+## Firmware-Testversionen (Dezember 2026)
+
+Die bisherige Referenzkonfiguration bleibt unverändert. Zwei **experimentelle, noch nicht am Speicher validierte** Varianten stehen zum kontrollierten Test bereit:
+
+| Version | YAML | Dokumentation |
+| --- | --- | --- |
+| V2.1e5 | [Konfiguration](esphome/versions/ttgo-modbus-v2.1e5.yaml) | [Kompatibilität, Wiederanlauf und Testplan](docs/V2.1e5.md) |
+| V2.2 | [Konfiguration](esphome/versions/ttgo-modbus-v2.2.yaml) | [WLAN-Präferenz, Modbus-Rücklesekontrolle, Diagnose und Testplan](docs/V2.2.md) |
+
+V2.2 ergänzt eine optionale lokale BSSID-Präferenz mit normaler SSID als Rückfall, echte Master-Rücklesekontrolle und begrenzte Wiederholungsversuche. Bei beiden Testversionen pausiert OTA Quiet auch die Steuerung; die nachfolgende Beschreibung gilt für die bisherige Referenzdatei. Vor Einsatz kompilieren, sichern und am Speicher kontrolliert testen. Persönliche WLAN-Daten bleiben in der lokalen ESPHome-Konfiguration.
+
+
 Lokale Steuerung und Überwachung eines **Marstek Venus** Speichers mit **LILYGO/TTGO T-Display**, **ESPHome**, **RS485/Modbus RTU** und **Home Assistant**.
 
 <a href="README.md"><img src="https://flagcdn.com/24x18/gb.png" width="24" height="18" alt="English"> English README</a>
