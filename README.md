@@ -1,5 +1,17 @@
 # Marstek Venus Modbus Implementation on ESP32 and ESPHome
 
+## Firmware update previews (December 2026)
+
+The original reference configuration below remains unchanged and is the established baseline. Two **experimental, not yet hardware-validated** ESPHome updates are available for controlled testing:
+
+| Version | YAML | Documentation |
+| --- | --- | --- |
+| V2.1e5 | [Configuration](esphome/versions/ttgo-modbus-v2.1e5.yaml) | [Compatibility, recovery and testing](docs/V2.1e5.md) |
+| V2.2 | [Configuration](esphome/versions/ttgo-modbus-v2.2.yaml) | [Wi-Fi preference, Modbus readback, diagnostics and testing](docs/V2.2.md) |
+
+V2.2 adds optional local BSSID preference with SSID fallback, actual master register verification and bounded retries. The previews also change OTA Quiet behavior (control pauses); the existing reference description below applies to the original file only. Compile, back up and validate under supervision before deployment. No local Wi-Fi credentials or specific BSSIDs are included.
+
+
 Local control and monitoring of a **Marstek Venus** battery using a **LILYGO/TTGO T-Display**, **ESPHome**, **RS485/Modbus RTU** and **Home Assistant**.
 
 <a href="README_DE.md"><img src="https://flagcdn.com/24x18/de.png" width="24" height="18" alt="Deutsch"> Deutsche README</a>
